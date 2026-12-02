@@ -7,3 +7,5 @@ dist/
 data/.secret
 
 backend/data/users.json
+
+backend/data/users.json
