@@ -1,0 +1,302 @@
+[
+  {
+    "id": "VID-SAMPLE1",
+    "machineType": "Harvester",
+    "module": "intro",
+    "language": "English",
+    "title": "Paddy Harvester \u2013 Introduction (sample)",
+    "url": "/api/media/videos/VID-SAMPLE1.mp4",
+    "sizeBytes": 16964,
+    "uploadedAt": "2026-12-01T00:00:00Z"
+  },
+  {
+    "id": "VID-SAMPLE2",
+    "machineType": "Harvester",
+    "module": "start",
+    "language": "English",
+    "title": "Paddy Harvester \u2013 How to start (sample)",
+    "url": "/api/media/videos/VID-SAMPLE2.mp4",
+    "sizeBytes": 15761,
+    "uploadedAt": "2026-12-01T00:00:00Z"
+  },
+  {
+    "id": "VID-SAMPLE3",
+    "machineType": "Harvester",
+    "module": "operate",
+    "language": "English",
+    "title": "Paddy Harvester \u2013 How to operate (sample)",
+    "url": "/api/media/videos/VID-SAMPLE3.mp4",
+    "sizeBytes": 16412,
+    "uploadedAt": "2026-12-01T00:00:00Z"
+  },
+  {
+    "id": "VID-SAMPLE4",
+    "machineType": "Harvester",
+    "module": "safety",
+    "language": "English",
+    "title": "Paddy Harvester \u2013 Safety instructions (sample)",
+    "url": "/api/media/videos/VID-SAMPLE4.mp4",
+    "sizeBytes": 16957,
+    "uploadedAt": "2026-12-01T00:00:00Z"
+  },
+  {
+    "id": "VID-SAMPLE5",
+    "machineType": "Harvester",
+    "module": "maintenance",
+    "language": "English",
+    "title": "Paddy Harvester \u2013 Maintenance (sample)",
+    "url": "/api/media/videos/VID-SAMPLE5.mp4",
+    "sizeBytes": 15963,
+    "uploadedAt": "2026-12-01T00:00:00Z"
+  },
+  {
+    "id": "VID-SAMPLE6",
+    "machineType": "Harvester",
+    "module": "problems",
+    "language": "English",
+    "title": "Paddy Harvester \u2013 Common problems (sample)",
+    "url": "/api/media/videos/VID-SAMPLE6.mp4",
+    "sizeBytes": 16718,
+    "uploadedAt": "2026-12-01T00:00:00Z"
+  },
+  {
+    "id": "VID-S-SEED1",
+    "machineType": "Seed Drill",
+    "module": "intro",
+    "language": "English",
+    "title": "Seed Drill \u2013 Introduction (sample)",
+    "url": "/api/media/videos/VID-S-SEED1.mp4",
+    "sizeBytes": 16403,
+    "uploadedAt": "2026-12-01T00:00:00Z"
+  },
+  {
+    "id": "VID-S-SEED2",
+    "machineType": "Seed Drill",
+    "module": "start",
+    "language": "English",
+    "title": "Seed Drill \u2013 How to start (sample)",
+    "url": "/api/media/videos/VID-S-SEED2.mp4",
+    "sizeBytes": 14017,
+    "uploadedAt": "2026-12-01T00:00:00Z"
+  },
+  {
+    "id": "VID-S-SEED3",
+    "machineType": "Seed Drill",
+    "module": "operate",
+    "language": "English",
+    "title": "Seed Drill \u2013 How to operate (sample)",
+    "url": "/api/media/videos/VID-S-SEED3.mp4",
+    "sizeBytes": 14666,
+    "uploadedAt": "2026-12-01T00:00:00Z"
+  },
+  {
+    "id": "VID-S-SEED4",
+    "machineType": "Seed Drill",
+    "module": "safety",
+    "language": "English",
+    "title": "Seed Drill \u2013 Safety instructions (sample)",
+    "url": "/api/media/videos/VID-S-SEED4.mp4",
+    "sizeBytes": 15206,
+    "uploadedAt": "2026-12-01T00:00:00Z"
+  },
+  {
+    "id": "VID-S-SEED5",
+    "machineType": "Seed Drill",
+    "module": "maintenance",
+    "language": "English",
+    "title": "Seed Drill \u2013 Maintenance (sample)",
+    "url": "/api/media/videos/VID-S-SEED5.mp4",
+    "sizeBytes": 14218,
+    "uploadedAt": "2026-12-01T00:00:00Z"
+  },
+  {
+    "id": "VID-S-SEED6",
+    "machineType": "Seed Drill",
+    "module": "problems",
+    "language": "English",
+    "title": "Seed Drill \u2013 Common problems (sample)",
+    "url": "/api/media/videos/VID-S-SEED6.mp4",
+    "sizeBytes": 14972,
+    "uploadedAt": "2026-12-01T00:00:00Z"
+  },
+  {
+    "id": "VID-S-MAIZE1",
+    "machineType": "Maize Harvester",
+    "module": "intro",
+    "language": "English",
+    "title": "Maize Harvester \u2013 Introduction (sample)",
+    "url": "/api/media/videos/VID-S-MAIZE1.mp4",
+    "sizeBytes": 17121,
+    "uploadedAt": "2026-12-01T00:00:00Z"
+  },
+  {
+    "id": "VID-S-MAIZE2",
+    "machineType": "Maize Harvester",
+    "module": "start",
+    "language": "English",
+    "title": "Maize Harvester \u2013 How to start (sample)",
+    "url": "/api/media/videos/VID-S-MAIZE2.mp4",
+    "sizeBytes": 14735,
+    "uploadedAt": "2026-12-01T00:00:00Z"
+  },
+  {
+    "id": "VID-S-MAIZE3",
+    "machineType": "Maize Harvester",
+    "module": "operate",
+    "language": "English",
+    "title": "Maize Harvester \u2013 How to operate (sample)",
+    "url": "/api/media/videos/VID-S-MAIZE3.mp4",
+    "sizeBytes": 15387,
+    "uploadedAt": "2026-12-01T00:00:00Z"
+  },
+  {
+    "id": "VID-S-MAIZE4",
+    "machineType": "Maize Harvester",
+    "module": "safety",
+    "language": "English",
+    "title": "Maize Harvester \u2013 Safety instructions (sample)",
+    "url": "/api/media/videos/VID-S-MAIZE4.mp4",
+    "sizeBytes": 15930,
+    "uploadedAt": "2026-12-01T00:00:00Z"
+  },
+  {
+    "id": "VID-S-MAIZE5",
+    "machineType": "Maize Harvester",
+    "module": "maintenance",
+    "language": "English",
+    "title": "Maize Harvester \u2013 Maintenance (sample)",
+    "url": "/api/media/videos/VID-S-MAIZE5.mp4",
+    "sizeBytes": 14934,
+    "uploadedAt": "2026-12-01T00:00:00Z"
+  },
+  {
+    "id": "VID-S-MAIZE6",
+    "machineType": "Maize Harvester",
+    "module": "problems",
+    "language": "English",
+    "title": "Maize Harvester \u2013 Common problems (sample)",
+    "url": "/api/media/videos/VID-S-MAIZE6.mp4",
+    "sizeBytes": 15692,
+    "uploadedAt": "2026-12-01T00:00:00Z"
+  },
+  {
+    "id": "VID-S-CANE1",
+    "machineType": "Sugarcane Harvester",
+    "module": "intro",
+    "language": "English",
+    "title": "Sugarcane Harvester \u2013 Introduction (sample)",
+    "url": "/api/media/videos/VID-S-CANE1.mp4",
+    "sizeBytes": 16471,
+    "uploadedAt": "2026-12-01T00:00:00Z"
+  },
+  {
+    "id": "VID-S-CANE2",
+    "machineType": "Sugarcane Harvester",
+    "module": "start",
+    "language": "English",
+    "title": "Sugarcane Harvester \u2013 How to start (sample)",
+    "url": "/api/media/videos/VID-S-CANE2.mp4",
+    "sizeBytes": 15505,
+    "uploadedAt": "2026-12-01T00:00:00Z"
+  },
+  {
+    "id": "VID-S-CANE3",
+    "machineType": "Sugarcane Harvester",
+    "module": "operate",
+    "language": "English",
+    "title": "Sugarcane Harvester \u2013 How to operate (sample)",
+    "url": "/api/media/videos/VID-S-CANE3.mp4",
+    "sizeBytes": 16161,
+    "uploadedAt": "2026-12-01T00:00:00Z"
+  },
+  {
+    "id": "VID-S-CANE4",
+    "machineType": "Sugarcane Harvester",
+    "module": "safety",
+    "language": "English",
+    "title": "Sugarcane Harvester \u2013 Safety instructions (sample)",
+    "url": "/api/media/videos/VID-S-CANE4.mp4",
+    "sizeBytes": 16695,
+    "uploadedAt": "2026-12-01T00:00:00Z"
+  },
+  {
+    "id": "VID-S-CANE5",
+    "machineType": "Sugarcane Harvester",
+    "module": "maintenance",
+    "language": "English",
+    "title": "Sugarcane Harvester \u2013 Maintenance (sample)",
+    "url": "/api/media/videos/VID-S-CANE5.mp4",
+    "sizeBytes": 15723,
+    "uploadedAt": "2026-12-01T00:00:00Z"
+  },
+  {
+    "id": "VID-S-CANE6",
+    "machineType": "Sugarcane Harvester",
+    "module": "problems",
+    "language": "English",
+    "title": "Sugarcane Harvester \u2013 Common problems (sample)",
+    "url": "/api/media/videos/VID-S-CANE6.mp4",
+    "sizeBytes": 16476,
+    "uploadedAt": "2026-12-01T00:00:00Z"
+  },
+  {
+    "id": "VID-S-COTTON1",
+    "machineType": "Cotton Picker",
+    "module": "intro",
+    "language": "English",
+    "title": "Cotton Picker \u2013 Introduction (sample)",
+    "url": "/api/media/videos/VID-S-COTTON1.mp4",
+    "sizeBytes": 16797,
+    "uploadedAt": "2026-12-01T00:00:00Z"
+  },
+  {
+    "id": "VID-S-COTTON2",
+    "machineType": "Cotton Picker",
+    "module": "start",
+    "language": "English",
+    "title": "Cotton Picker \u2013 How to start (sample)",
+    "url": "/api/media/videos/VID-S-COTTON2.mp4",
+    "sizeBytes": 14411,
+    "uploadedAt": "2026-12-01T00:00:00Z"
+  },
+  {
+    "id": "VID-S-COTTON3",
+    "machineType": "Cotton Picker",
+    "module": "operate",
+    "language": "English",
+    "title": "Cotton Picker \u2013 How to operate (sample)",
+    "url": "/api/media/videos/VID-S-COTTON3.mp4",
+    "sizeBytes": 15063,
+    "uploadedAt": "2026-12-01T00:00:00Z"
+  },
+  {
+    "id": "VID-S-COTTON4",
+    "machineType": "Cotton Picker",
+    "module": "safety",
+    "language": "English",
+    "title": "Cotton Picker \u2013 Safety instructions (sample)",
+    "url": "/api/media/videos/VID-S-COTTON4.mp4",
+    "sizeBytes": 15604,
+    "uploadedAt": "2026-12-01T00:00:00Z"
+  },
+  {
+    "id": "VID-S-COTTON5",
+    "machineType": "Cotton Picker",
+    "module": "maintenance",
+    "language": "English",
+    "title": "Cotton Picker \u2013 Maintenance (sample)",
+    "url": "/api/media/videos/VID-S-COTTON5.mp4",
+    "sizeBytes": 14616,
+    "uploadedAt": "2026-12-01T00:00:00Z"
+  },
+  {
+    "id": "VID-S-COTTON6",
+    "machineType": "Cotton Picker",
+    "module": "problems",
+    "language": "English",
+    "title": "Cotton Picker \u2013 Common problems (sample)",
+    "url": "/api/media/videos/VID-S-COTTON6.mp4",
+    "sizeBytes": 15371,
+    "uploadedAt": "2026-12-01T00:00:00Z"
+  }
+]

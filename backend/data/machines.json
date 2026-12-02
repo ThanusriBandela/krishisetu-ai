@@ -1,0 +1,243 @@
+[
+  {
+    "id": "AGRI-1024",
+    "name": "Paddy Harvester",
+    "type": "Harvester",
+    "location": "Village B",
+    "district": "Karnal",
+    "state": "Haryana",
+    "lat": 29.6857,
+    "lng": 76.9905,
+    "status": "Allocated",
+    "condition": "Good",
+    "capacityPerDay": 5,
+    "suitableCrops": [
+      "Paddy"
+    ],
+    "maintenanceDate": "2026-07-10",
+    "availableFrom": "2026-08-20",
+    "costPerKm": 22,
+    "provider": "Custom Hiring Center - Karnal",
+    "operations": [
+      "Harvesting"
+    ],
+    "allocatedTo": {
+      "requestId": "REQ-1002",
+      "farmerName": "Suman Devi",
+      "village": "Village A",
+      "crop": "Paddy",
+      "from": "2026-08-25",
+      "approvedAt": "2026-08-16T10:00:00+05:30",
+      "approvedBy": "Seed data"
+    }
+  },
+  {
+    "id": "AGRI-1031",
+    "name": "Paddy Harvester",
+    "type": "Harvester",
+    "location": "Village D",
+    "district": "Karnal",
+    "state": "Haryana",
+    "lat": 29.75,
+    "lng": 77.05,
+    "status": "Available",
+    "condition": "Fair",
+    "capacityPerDay": 3,
+    "suitableCrops": [
+      "Paddy"
+    ],
+    "maintenanceDate": "2026-06-02",
+    "availableFrom": "2026-08-18",
+    "costPerKm": 20,
+    "provider": "Farmer Producer Organization - Karnal",
+    "operations": [
+      "Harvesting"
+    ]
+  },
+  {
+    "id": "AGRI-1040",
+    "name": "Wheat Harvester",
+    "type": "Harvester",
+    "location": "Village E",
+    "district": "Karnal",
+    "state": "Haryana",
+    "lat": 29.6,
+    "lng": 76.85,
+    "status": "Available",
+    "condition": "Good",
+    "capacityPerDay": 6,
+    "suitableCrops": [
+      "Wheat"
+    ],
+    "maintenanceDate": "2026-07-20",
+    "availableFrom": "2026-08-15",
+    "costPerKm": 25,
+    "provider": "Department Machinery Pool",
+    "operations": [
+      "Harvesting"
+    ]
+  },
+  {
+    "id": "AGRI-1052",
+    "name": "Paddy Harvester",
+    "type": "Harvester",
+    "location": "Village A",
+    "district": "Karnal",
+    "state": "Haryana",
+    "lat": 29.72,
+    "lng": 76.95,
+    "status": "Maintenance",
+    "condition": "Under Repair",
+    "capacityPerDay": 5,
+    "suitableCrops": [
+      "Paddy"
+    ],
+    "maintenanceDate": "2026-08-16",
+    "availableFrom": "2026-08-26",
+    "costPerKm": 22,
+    "provider": "Custom Hiring Center - Karnal",
+    "operations": [
+      "Harvesting"
+    ]
+  },
+  {
+    "id": "AGRI-1061",
+    "name": "Seed Drill",
+    "type": "Seed Drill",
+    "location": "Village C",
+    "district": "Panipat",
+    "state": "Haryana",
+    "lat": 29.39,
+    "lng": 76.97,
+    "status": "Available",
+    "condition": "Good",
+    "capacityPerDay": 8,
+    "suitableCrops": [
+      "Wheat",
+      "Mustard"
+    ],
+    "maintenanceDate": "2026-07-01",
+    "availableFrom": "2026-08-19",
+    "costPerKm": 18,
+    "provider": "Department Machinery Pool",
+    "operations": [
+      "Sowing"
+    ]
+  },
+  {
+    "id": "AGRI-1077",
+    "name": "Paddy Harvester",
+    "type": "Harvester",
+    "location": "Village F",
+    "district": "Panipat",
+    "state": "Haryana",
+    "lat": 29.3,
+    "lng": 76.9,
+    "status": "Available",
+    "condition": "Good",
+    "capacityPerDay": 5,
+    "suitableCrops": [
+      "Paddy"
+    ],
+    "maintenanceDate": "2026-07-28",
+    "availableFrom": "2026-08-21",
+    "costPerKm": 23,
+    "provider": "Custom Hiring Center - Panipat",
+    "operations": [
+      "Harvesting"
+    ]
+  },
+  {
+    "status": "Available",
+    "condition": "Good",
+    "maintenanceDate": "2026-07-01",
+    "id": "AGRI-1088",
+    "name": "Maize Harvester",
+    "type": "Maize Harvester",
+    "location": "Village F",
+    "district": "Kurukshetra",
+    "state": "Haryana",
+    "lat": 29.9695,
+    "lng": 76.8783,
+    "capacityPerDay": 4,
+    "suitableCrops": [
+      "Maize"
+    ],
+    "operations": [
+      "Harvesting"
+    ],
+    "availableFrom": "2026-08-10",
+    "costPerKm": 20,
+    "provider": "Custom Hiring Center - Kurukshetra"
+  },
+  {
+    "status": "Available",
+    "condition": "Good",
+    "maintenanceDate": "2026-07-01",
+    "id": "AGRI-1093",
+    "name": "Sugarcane Harvester",
+    "type": "Sugarcane Harvester",
+    "location": "Village G",
+    "district": "Karnal",
+    "state": "Haryana",
+    "lat": 29.7,
+    "lng": 77.0,
+    "capacityPerDay": 6,
+    "suitableCrops": [
+      "Sugarcane"
+    ],
+    "operations": [
+      "Harvesting"
+    ],
+    "availableFrom": "2026-08-10",
+    "costPerKm": 30,
+    "provider": "Custom Hiring Center - Karnal"
+  },
+  {
+    "status": "Available",
+    "condition": "Good",
+    "maintenanceDate": "2026-07-01",
+    "id": "AGRI-1099",
+    "name": "Cotton Picker",
+    "type": "Cotton Picker",
+    "location": "Village H",
+    "district": "Hisar",
+    "state": "Haryana",
+    "lat": 29.1492,
+    "lng": 75.7217,
+    "capacityPerDay": 3,
+    "suitableCrops": [
+      "Cotton"
+    ],
+    "operations": [
+      "Harvesting"
+    ],
+    "availableFrom": "2026-08-10",
+    "costPerKm": 26,
+    "provider": "Custom Hiring Center - Hisar"
+  },
+  {
+    "status": "Available",
+    "condition": "Good",
+    "maintenanceDate": "2026-07-01",
+    "id": "AGRI-1104",
+    "name": "Seed Drill",
+    "type": "Seed Drill",
+    "location": "Village J",
+    "district": "Karnal",
+    "state": "Haryana",
+    "lat": 29.68,
+    "lng": 76.98,
+    "capacityPerDay": 8,
+    "suitableCrops": [
+      "Wheat",
+      "Mustard"
+    ],
+    "operations": [
+      "Sowing"
+    ],
+    "availableFrom": "2026-08-10",
+    "costPerKm": 15,
+    "provider": "Custom Hiring Center - Karnal"
+  }
+]

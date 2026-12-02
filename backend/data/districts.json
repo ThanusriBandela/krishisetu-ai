@@ -1,0 +1,254 @@
+[
+ {
+  "state": "Haryana",
+  "district": "Karnal",
+  "lat": 29.6857,
+  "lng": 76.9905
+ },
+ {
+  "state": "Haryana",
+  "district": "Panipat",
+  "lat": 29.3909,
+  "lng": 76.9635
+ },
+ {
+  "state": "Haryana",
+  "district": "Kurukshetra",
+  "lat": 29.9695,
+  "lng": 76.8783
+ },
+ {
+  "state": "Haryana",
+  "district": "Ambala",
+  "lat": 30.3782,
+  "lng": 76.7767
+ },
+ {
+  "state": "Haryana",
+  "district": "Sonipat",
+  "lat": 28.9931,
+  "lng": 77.0151
+ },
+ {
+  "state": "Haryana",
+  "district": "Hisar",
+  "lat": 29.1492,
+  "lng": 75.7217
+ },
+ {
+  "state": "Haryana",
+  "district": "Rohtak",
+  "lat": 28.8955,
+  "lng": 76.6066
+ },
+ {
+  "state": "Haryana",
+  "district": "Jind",
+  "lat": 29.3162,
+  "lng": 76.316
+ },
+ {
+  "state": "Haryana",
+  "district": "Kaithal",
+  "lat": 29.801,
+  "lng": 76.399
+ },
+ {
+  "state": "Punjab",
+  "district": "Ludhiana",
+  "lat": 30.901,
+  "lng": 75.8573
+ },
+ {
+  "state": "Punjab",
+  "district": "Amritsar",
+  "lat": 31.634,
+  "lng": 74.8723
+ },
+ {
+  "state": "Punjab",
+  "district": "Patiala",
+  "lat": 30.3398,
+  "lng": 76.3869
+ },
+ {
+  "state": "Punjab",
+  "district": "Sangrur",
+  "lat": 30.2458,
+  "lng": 75.8421
+ },
+ {
+  "state": "Punjab",
+  "district": "Jalandhar",
+  "lat": 31.326,
+  "lng": 75.5762
+ },
+ {
+  "state": "Uttar Pradesh",
+  "district": "Meerut",
+  "lat": 28.9845,
+  "lng": 77.7064
+ },
+ {
+  "state": "Uttar Pradesh",
+  "district": "Muzaffarnagar",
+  "lat": 29.4727,
+  "lng": 77.7085
+ },
+ {
+  "state": "Uttar Pradesh",
+  "district": "Saharanpur",
+  "lat": 29.968,
+  "lng": 77.551
+ },
+ {
+  "state": "Uttar Pradesh",
+  "district": "Lucknow",
+  "lat": 26.8467,
+  "lng": 80.9462
+ },
+ {
+  "state": "Uttar Pradesh",
+  "district": "Varanasi",
+  "lat": 25.3176,
+  "lng": 82.9739
+ },
+ {
+  "state": "Bihar",
+  "district": "Patna",
+  "lat": 25.5941,
+  "lng": 85.1376
+ },
+ {
+  "state": "Bihar",
+  "district": "Gaya",
+  "lat": 24.7914,
+  "lng": 85.0002
+ },
+ {
+  "state": "Madhya Pradesh",
+  "district": "Bhopal",
+  "lat": 23.2599,
+  "lng": 77.4126
+ },
+ {
+  "state": "Madhya Pradesh",
+  "district": "Indore",
+  "lat": 22.7196,
+  "lng": 75.8577
+ },
+ {
+  "state": "Maharashtra",
+  "district": "Pune",
+  "lat": 18.5204,
+  "lng": 73.8567
+ },
+ {
+  "state": "Maharashtra",
+  "district": "Nashik",
+  "lat": 19.9975,
+  "lng": 73.7898
+ },
+ {
+  "state": "Maharashtra",
+  "district": "Nagpur",
+  "lat": 21.1458,
+  "lng": 79.0882
+ },
+ {
+  "state": "Gujarat",
+  "district": "Ahmedabad",
+  "lat": 23.0225,
+  "lng": 72.5714
+ },
+ {
+  "state": "Gujarat",
+  "district": "Rajkot",
+  "lat": 22.3039,
+  "lng": 70.8022
+ },
+ {
+  "state": "Telangana",
+  "district": "Hyderabad",
+  "lat": 17.385,
+  "lng": 78.4867
+ },
+ {
+  "state": "Telangana",
+  "district": "Warangal",
+  "lat": 17.9689,
+  "lng": 79.5941
+ },
+ {
+  "state": "Telangana",
+  "district": "Nizamabad",
+  "lat": 18.6725,
+  "lng": 78.0941
+ },
+ {
+  "state": "Andhra Pradesh",
+  "district": "Guntur",
+  "lat": 16.3067,
+  "lng": 80.4365
+ },
+ {
+  "state": "Andhra Pradesh",
+  "district": "Krishna",
+  "lat": 16.1905,
+  "lng": 80.7347
+ },
+ {
+  "state": "Tamil Nadu",
+  "district": "Thanjavur",
+  "lat": 10.787,
+  "lng": 79.1378
+ },
+ {
+  "state": "Tamil Nadu",
+  "district": "Madurai",
+  "lat": 9.9252,
+  "lng": 78.1198
+ },
+ {
+  "state": "Karnataka",
+  "district": "Mysuru",
+  "lat": 12.2958,
+  "lng": 76.6394
+ },
+ {
+  "state": "Karnataka",
+  "district": "Mandya",
+  "lat": 12.5218,
+  "lng": 76.8951
+ },
+ {
+  "state": "Kerala",
+  "district": "Palakkad",
+  "lat": 10.7867,
+  "lng": 76.6548
+ },
+ {
+  "state": "Odisha",
+  "district": "Cuttack",
+  "lat": 20.4625,
+  "lng": 85.883
+ },
+ {
+  "state": "Odisha",
+  "district": "Bhubaneswar",
+  "lat": 20.2961,
+  "lng": 85.8245
+ },
+ {
+  "state": "West Bengal",
+  "district": "Bardhaman",
+  "lat": 23.2324,
+  "lng": 87.8615
+ },
+ {
+  "state": "West Bengal",
+  "district": "Hooghly",
+  "lat": 22.9,
+  "lng": 88.39
+ }
+]
